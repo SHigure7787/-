@@ -1,0 +1,419 @@
+body {
+    text-align: center;
+    background-color: #f4e6d7;
+    margin: 0;
+    isolation: isolate;
+}
+
+#top {
+    background-color: #3755a5;
+    color: #ffffff;
+    padding: 10px;
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#top ul {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 25px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#top a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+#top a:hover {
+    color: #6ba8d6;
+}
+
+img {
+    width: 400px;
+    height: auto;
+    margin-top: 30px;
+}
+
+#favorite ul {
+    width: fit-content;
+    margin: auto;
+}
+
+.planePath {
+    fill: none;
+    stroke: #D9DADA;
+    stroke-width: 3;
+}
+
+#coloredTrail path {
+    fill: none;
+    stroke-width: 3;
+    stroke-linecap: round;
+}
+
+.planePath {
+    fill: none;
+    stroke: #D9DADA;
+    stroke-width: 3;
+}
+
+#coloredTrail path {
+    fill: none;
+    stroke-width: 3;
+    stroke-linecap: round;
+}
+
+/* 紙飛行機を白にする */
+.fil1 {
+    fill: #FFFFFF;
+}
+
+.fil2 {
+    fill: #FFFFFF;
+}
+
+.fil3 {
+    fill: #FFFFFF;
+}
+
+.fil4 {
+    fill: #FFFFFF;
+}
+
+.youtube-list a {
+    display: block;
+    transition: 0.3s;
+}
+
+.youtube-list a {
+    display: block;
+    transition: 0.4s ease;
+}
+
+.youtube-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.youtube-list a {
+    display: block;
+    transition: 0.4s ease;
+}
+
+.youtube-list img {
+    width: 300px;
+    height: auto;
+    display: block;
+}
+
+/* カーソルを乗せたとき */
+.youtube-list a:hover {
+    filter: drop-shadow(6px 8px 6px rgba(0, 0, 0, 0.25));
+    transform: translateY(-4px);
+}
+
+.stars {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.star {
+    position: absolute;
+    color: #404cce;
+    opacity: 0.7;
+    animation: floating 4s ease-in-out infinite;
+}
+
+.red-star {
+    position: absolute;
+    color: #F03C32;
+    opacity: 0.85;
+    animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+body {
+    font-family: "Zen Maru Gothic", sans-serif;
+}
+
+/* ===== 背景SVG ===== */
+
+
+#background-svg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    z-index: -1;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+#background-svg svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+#home {
+    clip-path: url(#cache);
+}
+
+#red {
+    fill: none;
+    opacity: 0.15;
+    stroke: #CE1B5F;
+    stroke-width: 12;
+    stroke-miterlimit: 10;
+    animation: show 4s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+#blue {
+    fill: none;
+    opacity: 0.15;
+    stroke: #06A1C4;
+    stroke-width: 12;
+    stroke-miterlimit: 10;
+    animation: show 4s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+#light-blue {
+    fill: none;
+    opacity: 0.15;
+    stroke: #06A1C4;
+    stroke-width: 6;
+    stroke-miterlimit: 10;
+    stroke-dasharray: 200;
+    stroke-dashoffset: 800;
+    animation: draw 4s;
+    animation-fill-mode: forwards;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes draw {
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+@keyframes show {
+    0% {
+        opacity: 0.15;
+    }
+
+    50% {
+        opacity: 0.2;
+    }
+
+    100% {
+        opacity: 0.15;
+    }
+}
+
+#background-svg svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    animation: bgMove 20s linear infinite;
+}
+
+@keyframes bgMove {
+    0% {
+        transform: translate(0, 0);
+    }
+
+    50% {
+        transform: translate(-30px, 20px);
+    }
+
+    100% {
+        transform: translate(0, 0);
+    }
+}
+
+.tengoku {
+    color: #80C8EF;
+    text-decoration: none;
+}
+
+.shanti {
+    color: #CD3764;
+    text-decoration: none;
+}
+
+.saegusa {
+    color: #F03C32;
+    text-decoration: none;
+}
+
+/* ===== オリジナル曲3つ ===== */
+
+.original-songs {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px auto;
+}
+
+.original-song {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    transition: 0.4s ease;
+}
+
+.original-song img {
+    width: 300px;
+    height: auto;
+    display: block;
+    margin-top: 0;
+}
+
+.original-song span {
+    display: block;
+    margin-top: 12px;
+    font-size: 20px;
+}
+
+/* カーソルを乗せたとき */
+.original-song:hover {
+    filter: drop-shadow(6px 8px 6px rgba(0, 0, 0, 0.25));
+    transform: translateY(-4px);
+}
+
+#top h1 {
+    overflow: hidden;
+    white-space: nowrap;
+    width: 0;
+    margin-left: auto;
+    margin-right: auto;
+    border-right: 3px solid white;
+    animation:
+        typing 2.5s steps(18, end) forwards,
+        blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+
+    to {
+        width: 18ch;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+/* サイト全体のコピー・選択を禁止 */
+* {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+
+
+/* ===== スマホ用の背景・レイアウト調整 ===== */
+
+@media screen and (max-width: 600px) {
+
+    /* 背景をスマホの表示領域に合わせる */
+    #background-svg {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        height: 100dvh;
+        overflow: hidden;
+    }
+
+    #background-svg svg {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        animation: none;
+    }
+
+    /* 画像が画面からはみ出さないようにする */
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* YouTube画像を縦並びにする */
+    .youtube-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .youtube-list img {
+        width: min(300px, 90vw);
+    }
+
+    /* オリジナル曲も縦並びにする */
+    .original-songs {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .original-song img {
+        width: min(300px, 90vw);
+    }
+
+    /* メニューを折り返す */
+    #top ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 12px;
+    }
+
+    /* タイトルをスマホ幅に収める */
+    #top h1 {
+        width: auto;
+        max-width: 100%;
+        font-size: clamp(18px, 5vw, 26px);
+        white-space: normal;
+        animation: none;
+        border-right: none;
+    }
+}
